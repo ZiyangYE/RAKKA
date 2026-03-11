@@ -1,0 +1,26 @@
+# Keil user-specific files
+firmware/*.uvguix.*
+
+# Build outputs
+firmware/Objects/
+firmware/Listings/
+
+# Common generated artifacts if they appear outside build folders
+firmware/*.axf
+firmware/*.bin
+firmware/*.crf
+firmware/*.dep
+firmware/*.d
+firmware/*.hex
+firmware/*.htm
+firmware/*.lnp
+firmware/*.map
+firmware/*.o
+firmware/*.sct
+
+# Backup files
+firmware/*.Bak
+
+# OS/editor noise
+Thumbs.db
+.DS_Store

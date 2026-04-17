@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="top" Register="5" Lut="7" T_Register="2133(5)" T_Alu="177(0)" T_Lut="4884(7)" T_MULT27X36="2(0)" T_Bsram="8(0)">
+    <SubModule name="cpu" Register="1938" Alu="166" Lut="4803" MULT27X36="2" T_Register="1938(1938)" T_Alu="166(166)" T_Lut="4803(4803)" T_MULT27X36="2(2)"/>
+    <SubModule name="interc" Register="5" Lut="16" T_Register="5(5)" T_Lut="16(16)"/>
+    <SubModule name="ram" Register="105" Alu="11" Lut="13" Bsram="8" T_Register="105(105)" T_Alu="11(11)" T_Lut="13(13)" T_Bsram="8(8)"/>
+    <SubModule name="gpio" Register="80" Lut="45" T_Register="80(80)" T_Lut="45(45)"/>
+</Module>

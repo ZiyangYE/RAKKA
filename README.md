@@ -11,20 +11,20 @@ Project story:
 - Completed in one month.
 
 Implementation platform:
-- Artix-7 A7-35T
+- Gowin GW5A-LV25MG121NC1/I0
 
 Implementation results:
 
 Timing:
-- Setup worst slack (WNS): 0.125 ns
-- Hold worst slack (WHS): 0.058 ns
-- Max Freq (estimated): 101.27 MHz
+- Setup worst slack (WNS): 0.010 ns
+- Hold worst slack (WHS): 0.084 ns
+- Max Freq (estimated): 50.024 MHz
 
 Utilization:
-- Slice LUTs: 3194
-- Slice Registers: 2224
-- Block RAM Tile: 4
-- DSPs: 3
+- Slice LUTs: 5066
+- Slice Registers: 2133
+- Block RAM Tile: 8
+- DSPs: 2
 
 Testing and bug reports:
 - In addition to this project, I also performed as much testing as possible.
@@ -45,20 +45,20 @@ RAKKA 是一个面向 FPGA 设计的、vibed 32 位 RISC 内核。
 - 在 1 个月内完成。
 
 实现平台：
-- Artix-7 A7-35T
+- Gowin GW5A-LV25MG121NC1/I0
 
 实现结果：
 
 时序：
-- Setup 最差裕量（WNS）：0.125 ns
-- Hold 最差裕量（WHS）：0.058 ns
-- 最大频率（估算）：101.27 MHz
+- Setup 最差裕量（WNS）：0.010 ns
+- Hold 最差裕量（WHS）：0.084 ns
+- 最大频率（估算）：50.024 MHz
 
 资源利用率：
-- Slice LUTs：3194
-- Slice Registers：2224
-- Block RAM Tile：4
-- DSPs：3
+- Slice LUTs：5066
+- Slice Registers：2133
+- Block RAM Tile：8
+- DSPs：2
 
 测试与缺陷反馈：
 - 除了这个工程外，我还进行了尽量多的测试。
